@@ -4,79 +4,150 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Mohammed Sleibi</title>
+<title>Mohammed Sleibi | Personal Portfolio</title>
 <link rel="stylesheet" href="style.css">
+<style>
+.portfolio-images {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 24px;
+  margin: 30px 0;
+}
+.portfolio-images img {
+  width: 100%;
+  height: 260px;
+  object-fit: cover;
+  border-radius: 14px;
+  display: block;
+}
+.image-caption {
+  margin-top: 10px;
+  font-weight: bold;
+}
+</style>
 </head>
+
 <body>
 
 <header>
-<div class="brand">Mohammed Sleibi</div>
-<p class="tagline">Computer Engineering • Technology • Continuous Learning</p>
+  <div class="brand">Mohammed Sleibi</div>
+  <p class="tagline">Computer Engineering • Technology • Continuous Learning</p>
 </header>
 
 <nav>
-<div class="nav-inner">
-<a href="index.html" aria-current="page">Home</a>
-<a href="about.html">About</a>
-<a href="resume.html">Resume</a>
-<a href="projects.html">Projects</a>
-<a href="skills.html">Skills</a>
-<a href="goals.html">Goals</a>
-<a href="contact.html">Contact</a>
-</div>
+  <div class="nav-inner">
+    <a href="index.html" aria-current="page">Home</a>
+    <a href="about.html">About</a>
+    <a href="resume.html">Resume</a>
+    <a href="projects.html">Projects</a>
+    <a href="skills.html">Skills</a>
+    <a href="goals.html">Goals</a>
+    <a href="contact.html">Contact</a>
+  </div>
 </nav>
 
 <main>
+
 <section class="hero">
-<div class="hero-inner">
-<p class="eyebrow">Welcome to my portfolio</p>
-<h1>Hello, I'm Mohammed Sleibi.</h1>
-<p>I am a Computer Engineering student interested in software, technology, and solving problems through practical projects. This website introduces my background, education, developing skills, and professional goals.</p>
-<a class="button" href="projects.html">Explore My Projects</a>
-<a class="button secondary" href="about.html">Learn About Me</a>
-</div>
+  <div class="hero-inner">
+    <p class="eyebrow">Welcome to my portfolio</p>
+    <h1>Hello, I'm Mohammed Sleibi.</h1>
+    <p>
+      I am a Computer Engineering student interested in
+      software, technology, and solving problems through
+      practical projects. This website introduces my
+      background, education, developing skills, and
+      professional goals.
+    </p>
+    <a class="button" href="projects.html">Explore My Projects</a>
+    <a class="button secondary" href="about.html">Learn About Me</a>
+  </div>
 </section>
 
 <section class="container">
-<h2>A little about this website</h2>
-<p class="section-intro">This portfolio is a place to present what I am learning, the work I complete, and the direction I want to take in technology.</p>
+  <h2>Technology and Engineering</h2>
+  <p class="section-intro">
+    I enjoy exploring computer technology, programming,
+    and practical engineering projects.
+  </p>
 
-<div class="grid">
-<article class="card">
-<span class="number">01 / BACKGROUND</span>
-<h3>About Me</h3>
-<p>Learn about my interests, approach to learning, and motivation to grow in technology.</p>
-<p><a href="about.html">Read more →</a></p>
-</article>
+  <div class="portfolio-images">
+    <div>
+      <img src="coding-workspace.png.jpg"
+           alt="Computer programming workspace">
+      <p class="image-caption">Programming and Technology</p>
+    </div>
 
-<article class="card">
-<span class="number">02 / EXPERIENCE</span>
-<h3>Resume</h3>
-<p>Explore my academic background, developing technical skills, projects, and professional goals.</p>
-<p><a href="resume.html">View my resume →</a></p>
-</article>
-
-<article class="card">
-<span class="number">03 / EXPERIENCE</span>
-<h3>Projects & Skills</h3>
-<p>See examples of coursework and technical skills I am continuing to develop.</p>
-<p><a href="projects.html">View projects →</a></p>
-</article>
-</div>
+    <div>
+      <img src="- engineering-project.png.jpg"
+           alt="Computer engineering electronics project">
+      <p class="image-caption">Computer Engineering Projects</p>
+    </div>
+  </div>
 </section>
 
 <section class="container">
-<div class="callout">
-<h2>My goal</h2>
-<p>To keep learning, build useful technology, and develop the technical and communication skills needed to contribute to a professional team.</p>
-<a class="button" href="goals.html">View My Goals</a>
-</div>
+  <h2>A Little About My Portfolio</h2>
+  <p class="section-intro">
+    This portfolio presents what I am learning, the work
+    I complete, and the direction I want to take in technology.
+  </p>
+
+  <div class="grid">
+
+    <article class="card">
+      <span class="number">01 / BACKGROUND</span>
+      <h3>About Me</h3>
+      <p>
+        Learn about my interests, approach to learning,
+        and motivation to grow in technology.
+      </p>
+      <p><a href="about.html">Read more →</a></p>
+    </article>
+
+    <article class="card">
+      <span class="number">02 / EXPERIENCE</span>
+      <h3>Resume</h3>
+      <p>
+        Explore my academic background, developing
+        technical skills, projects, and professional goals.
+      </p>
+      <p><a href="resume.html">View my resume →</a></p>
+    </article>
+
+    <article class="card">
+      <span class="number">03 / LEARNING</span>
+      <h3>Projects & Skills</h3>
+      <p>
+        See examples of coursework and technical skills
+        I am continuing to develop.
+      </p>
+      <p><a href="projects.html">View projects →</a></p>
+    </article>
+
+  </div>
 </section>
+
+<section class="container">
+  <div class="callout">
+    <h2>My Professional Goal</h2>
+    <p>
+      To keep learning, build useful technology, and develop
+      the technical and communication skills needed to
+      contribute to a professional team.
+    </p>
+    <a class="button" href="goals.html">View My Goals</a>
+  </div>
+</section>
+
 </main>
 
 <footer>
-<p>© 2026 Mohammed Sleibi</p>
-<p class="small">A student portfolio focused on learning, projects, and professional growth.</p>
+  <p>© 2026 Mohammed Sleibi</p>
+  <p class="small">
+    A Computer Engineering student portfolio focused on
+    learning, projects, and professional growth.
+  </p>
 </footer>
 
 </body>
